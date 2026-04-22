@@ -1,0 +1,30 @@
+{
+    "python_course": {
+        "id": "python_course",
+        "title": "Python Full Course",
+        "url": "https://d36fm8olcsdb0x.cloudfront.net/education/python_course.mp4",
+        "category": "education",
+        "thumbnail": "https://i.imgur.com/eO3wFfF.jpeg"
+    },
+    "java_course": {
+        "id": "java_course",
+        "title": "Java Tutorial for Beginners",
+        "url": "https://d36fm8olcsdb0x.cloudfront.net/education/java_course.mp4",
+        "category": "education",
+        "thumbnail": "https://i.imgur.com/ZWmIrt8.jpeg"
+    },
+    "cpp_course": {
+        "id": "cpp_course",
+        "title": "C++ Tutorial for Beginners",
+        "url": "https://d36fm8olcsdb0x.cloudfront.net/education/cpp_course.mp4",
+        "category": "education",
+        "thumbnail": "https://i.imgur.com/6Z13kAg.jpeg"
+    },
+    "c_course": {
+        "id": "c_course",
+        "title": "C Language Tutorial",
+        "url": "https://d36fm8olcsdb0x.cloudfront.net/education/c_course.mp4",
+        "category": "education",
+        "thumbnail": "https://i.imgur.com/lYmBQuG.jpeg"
+    }
+}
